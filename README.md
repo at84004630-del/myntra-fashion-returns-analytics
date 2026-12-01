@@ -2,7 +2,10 @@
 
 **Tech Stack:** SQL (SQLite / PostgreSQL CTEs & Window Functions) • Python (Pandas, NumPy, Matplotlib, Seaborn, OpenPyXL) • Power BI (DAX) • Excel KPI Reporting
 
-An end-to-end retail analytics project analyzing **15,000 fashion e-commerce orders** (`14,280` shipped) across **6 apparel/lifestyle categories**, **24 brands**, **3 city tiers**, and **4 payment channels** to diagnose **return leakage, discount cannibalization, and COD Return-to-Origin (RTO) losses**.
+An end-to-end retail analytics project analyzing **15,000 online fashion orders** (`14,280` shipped) to answer three practical business questions:
+1. **Which categories and brands lose the most money to returns?**
+2. **Do heavy discounts (>40% off) actually hurt profit margin due to higher returns?**
+3. **Where do Cash-on-Delivery (COD) shipments fail most before delivery (RTO)?**
 
 ---
 
