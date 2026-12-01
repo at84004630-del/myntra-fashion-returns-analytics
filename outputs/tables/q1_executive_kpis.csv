@@ -1,0 +1,2 @@
+total_orders,shipped_orders,delivered_orders,returned_orders,rto_orders,gross_gmv,net_realized_revenue,return_and_rto_gmv_leakage,avg_order_value,customer_return_rate_pct,rto_rate_pct,total_reverse_logistics_loss,total_net_margin,net_margin_pct
+15000,14280,10933,2503,844,35825399.1,27069519.45,8755879.65,2508.78,18.63,5.91,376960.8,9877322.81,36.49

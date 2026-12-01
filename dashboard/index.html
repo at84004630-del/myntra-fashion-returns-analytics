@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Fashion E-Commerce Returns & RTO Executive Dashboard</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; margin: 0; background: #f8fafc; color: #0f172a; }
+  .topbar { background: #0f172a; color: #fff; padding: 18px 28px; display: flex; justify-content: space-between; align-items: center; }
+  .topbar h1 { margin: 0; font-size: 1.25rem; }
+  .topbar span { font-size: 0.85rem; color: #94a3b8; }
+  .container { max-width: 1240px; margin: 24px auto; padding: 0 20px; }
+  .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px; margin-bottom: 24px; }
+  .card { background: #fff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 16px 18px; box-shadow: 0 1px 2px rgba(15,23,42,0.04); }
+  .kpi-label { font-size: 0.78rem; text-transform: uppercase; color: #64748b; font-weight: 700; letter-spacing: 0.04em; }
+  .kpi-val { font-size: 1.55rem; font-weight: 800; margin-top: 6px; color: #0f172a; }
+  .kpi-sub { font-size: 0.8rem; color: #475569; margin-top: 4px; }
+  .chart-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(520px, 1fr)); gap: 20px; }
+  .card h3 { margin: 0 0 12px 0; font-size: 1rem; color: #1e293b; }
+</style>
+</head>
+<body>
+<div class="topbar">
+  <h1>Myntra-Domain Fashion Retail — Returns, Discount & RTO Analytics</h1>
+  <span>15,000 Orders | SQL + Python + BI</span>
+</div>
+<div class="container">
+  <div class="kpi-grid" id="kpis"></div>
+  <div class="chart-grid">
+    <div class="card"><h3>Category Net Revenue vs. Return Rate (%)</h3><canvas id="catChart"></canvas></div>
+    <div class="card"><h3>Discount Band vs. Return Rate & Net Margin (%)</h3><canvas id="discChart"></canvas></div>
+    <div class="card"><h3>Monthly Gross GMV vs. Net Realized Revenue</h3><canvas id="monthChart"></canvas></div>
+    <div class="card"><h3>Return & RTO Root Causes</h3><canvas id="reasonChart"></canvas></div>
+  </div>
+</div>
+<script>
+const DATA = {"kpis": {"total_orders": 15000.0, "shipped_orders": 14280.0, "delivered_orders": 10933.0, "returned_orders": 2503.0, "rto_orders": 844.0, "gross_gmv": 35825399.1, "net_realized_revenue": 27069519.45, "return_and_rto_gmv_leakage": 8755879.65, "avg_order_value": 2508.78, "customer_return_rate_pct": 18.63, "rto_rate_pct": 5.91, "total_reverse_logistics_loss": 376960.8, "total_net_margin": 9877322.81, "net_margin_pct": 36.49}, "categories": [{"category": "Footwear", "shipped_orders": 2273, "return_rate_pct": 25.08, "rto_rate_pct": 5.98, "gross_gmv": 8487998.85, "net_revenue": 6017395.35, "reverse_logistics_cost": 75381.0, "net_margin": 1979017.44, "revenue_share_pct": 22.23, "return_risk_rank": 1}, {"category": "Women Western Wear", "shipped_orders": 3423, "return_rate_pct": 22.8, "rto_rate_pct": 6.19, "gross_gmv": 7614767.15, "net_revenue": 5566594.4, "reverse_logistics_cost": 106376.7, "net_margin": 2000533.25, "revenue_share_pct": 20.56, "return_risk_rank": 2}, {"category": "Ethnic Wear", "shipped_orders": 2650, "return_rate_pct": 20.97, "rto_rate_pct": 6.23, "gross_gmv": 9032132.7, "net_revenue": 6711114.9, "reverse_logistics_cost": 76892.75, "net_margin": 2825694.7, "revenue_share_pct": 24.79, "return_risk_rank": 3}, {"category": "Men Casual Wear", "shipped_orders": 3120, "return_rate_pct": 15.69, "rto_rate_pct": 5.42, "gross_gmv": 6506302.5, "net_revenue": 5201689.25, "reverse_logistics_cost": 72101.2, "net_margin": 1707647.71, "revenue_share_pct": 19.22, "return_risk_rank": 4}, {"category": "Activewear", "shipped_orders": 1531, "return_rate_pct": 12.81, "rto_rate_pct": 6.21, "gross_gmv": 2467021.25, "net_revenue": 2025019.95, "reverse_logistics_cost": 31292.7, "net_margin": 700134.19, "revenue_share_pct": 7.48, "return_risk_rank": 5}, {"category": "Accessories & Beauty", "shipped_orders": 1283, "return_rate_pct": 5.51, "rto_rate_pct": 5.22, "gross_gmv": 1717176.65, "net_revenue": 1547705.6, "reverse_logistics_cost": 14916.45, "net_margin": 664295.52, "revenue_share_pct": 5.72, "return_risk_rank": 6}], "discounts": [{"discount_band": "01. Low (0-10%)", "shipped_orders": 3828, "avg_selling_price": 3156.6, "return_rate_pct": 16.78, "net_revenue": 9235175.9, "net_margin": 4561161.46, "net_margin_pct": 49.39}, {"discount_band": "02. Moderate (11-25%)", "shipped_orders": 3252, "avg_selling_price": 2717.98, "return_rate_pct": 17.0, "net_revenue": 6735437.6, "net_margin": 2755370.12, "net_margin_pct": 40.91}, {"discount_band": "03. High (26-40%)", "shipped_orders": 5429, "avg_selling_price": 2212.19, "return_rate_pct": 19.42, "net_revenue": 9039172.9, "net_margin": 2513881.52, "net_margin_pct": 27.81}, {"discount_band": "04. Deep (>40%)", "shipped_orders": 1771, "avg_selling_price": 1633.56, "return_rate_pct": 23.16, "net_revenue": 2059733.05, "net_margin": 46909.71, "net_margin_pct": 2.28}], "rto_matrix": [{"city_tier": "Tier 1", "payment_channel": "COD", "shipped_orders": 1151, "rto_orders": 97, "rto_rate_pct": 8.43, "rto_logistics_loss": 7469.0}, {"city_tier": "Tier 1", "payment_channel": "Prepaid (UPI/Card/Wallet)", "shipped_orders": 5472, "rto_orders": 72, "rto_rate_pct": 1.32, "rto_logistics_loss": 5544.0}, {"city_tier": "Tier 2", "payment_channel": "COD", "shipped_orders": 1899, "rto_orders": 277, "rto_rate_pct": 14.59, "rto_logistics_loss": 27921.6}, {"city_tier": "Tier 2", "payment_channel": "Prepaid (UPI/Card/Wallet)", "shipped_orders": 2847, "rto_orders": 31, "rto_rate_pct": 1.09, "rto_logistics_loss": 3124.8}, {"city_tier": "Tier 3", "payment_channel": "COD", "shipped_orders": 1685, "rto_orders": 356, "rto_rate_pct": 21.13, "rto_logistics_loss": 47348.0}, {"city_tier": "Tier 3", "payment_channel": "Prepaid (UPI/Card/Wallet)", "shipped_orders": 1226, "rto_orders": 11, "rto_rate_pct": 0.9, "rto_logistics_loss": 1463.0}], "reasons": [{"return_reason": "Size/Fit Issue", "incident_count": 1557, "share_of_failed_orders_pct": 46.52, "gmv_lost": 4198642.45, "reverse_logistics_cost": 176672.1}, {"return_reason": "COD Undelivered / Refused", "incident_count": 844, "share_of_failed_orders_pct": 25.22, "gmv_lost": 2114424.5, "reverse_logistics_cost": 92870.4}, {"return_reason": "Quality/Fabric Mismatch", "incident_count": 554, "share_of_failed_orders_pct": 16.55, "gmv_lost": 1517640.2, "reverse_logistics_cost": 63371.55}, {"return_reason": "Style/Color Expectation", "incident_count": 392, "share_of_failed_orders_pct": 11.71, "gmv_lost": 925172.5, "reverse_logistics_cost": 44046.75}], "monthly": [{"order_month": "2025-01", "shipped_orders": 1034, "gross_gmv": 2810623.0, "net_revenue": 2152621.7, "return_rate_pct": 16.41, "mom_net_revenue_growth_pct": NaN}, {"order_month": "2025-02", "shipped_orders": 824, "gross_gmv": 2302475.6, "net_revenue": 1789947.8, "return_rate_pct": 17.83, "mom_net_revenue_growth_pct": -16.85}, {"order_month": "2025-03", "shipped_orders": 844, "gross_gmv": 2321094.0, "net_revenue": 1739276.5, "return_rate_pct": 18.42, "mom_net_revenue_growth_pct": -2.83}, {"order_month": "2025-04", "shipped_orders": 979, "gross_gmv": 2605984.2, "net_revenue": 2010799.2, "return_rate_pct": 17.75, "mom_net_revenue_growth_pct": 15.61}, {"order_month": "2025-05", "shipped_orders": 1062, "gross_gmv": 2862116.1, "net_revenue": 2208818.6, "return_rate_pct": 17.38, "mom_net_revenue_growth_pct": 9.85}, {"order_month": "2025-06", "shipped_orders": 1405, "gross_gmv": 3113788.75, "net_revenue": 2355996.65, "return_rate_pct": 19.23, "mom_net_revenue_growth_pct": 6.66}, {"order_month": "2025-07", "shipped_orders": 1452, "gross_gmv": 3195689.35, "net_revenue": 2361776.65, "return_rate_pct": 18.98, "mom_net_revenue_growth_pct": 0.25}, {"order_month": "2025-08", "shipped_orders": 977, "gross_gmv": 2681667.8, "net_revenue": 1934926.5, "return_rate_pct": 20.11, "mom_net_revenue_growth_pct": -18.07}, {"order_month": "2025-09", "shipped_orders": 1027, "gross_gmv": 2804692.9, "net_revenue": 2151726.2, "return_rate_pct": 17.49, "mom_net_revenue_growth_pct": 11.2}, {"order_month": "2025-10", "shipped_orders": 1866, "gross_gmv": 4211706.35, "net_revenue": 3112329.3, "return_rate_pct": 20.73, "mom_net_revenue_growth_pct": 44.64}, {"order_month": "2025-11", "shipped_orders": 1757, "gross_gmv": 4012930.65, "net_revenue": 3033374.75, "return_rate_pct": 19.42, "mom_net_revenue_growth_pct": -2.54}, {"order_month": "2025-12", "shipped_orders": 1053, "gross_gmv": 2902630.4, "net_revenue": 2217925.6, "return_rate_pct": 17.09, "mom_net_revenue_growth_pct": -26.88}]};
+const k = DATA.kpis;
+const kpiCards = [
+  ["Gross GMV", "Rs " + (k.gross_gmv/1e5).toFixed(2) + " L", k.shipped_orders + " shipped orders"],
+  ["Net Realized Revenue", "Rs " + (k.net_realized_revenue/1e5).toFixed(2) + " L", "Leakage: Rs " + (k.return_and_rto_gmv_leakage/1e5).toFixed(2) + " L"],
+  ["Customer Return Rate", k.customer_return_rate_pct + "%", k.returned_orders + " returned orders"],
+  ["RTO Rate", k.rto_rate_pct + "%", "Reverse Cost: Rs " + (k.total_reverse_logistics_loss/1e5).toFixed(2) + " L"],
+  ["Net Contribution Margin", k.net_margin_pct + "%", "Rs " + (k.total_net_margin/1e5).toFixed(2) + " L total"]
+];
+document.getElementById("kpis").innerHTML = kpiCards.map(c => `<div class="card"><div class="kpi-label">${c[0]}</div><div class="kpi-val">${c[1]}</div><div class="kpi-sub">${c[2]}</div></div>`).join("");
+
+new Chart(document.getElementById("catChart"), {
+  type: "bar",
+  data: {
+    labels: DATA.categories.map(d => d.category),
+    datasets: [
+      { label: "Net Revenue (Lakhs)", data: DATA.categories.map(d => +(d.net_revenue/1e5).toFixed(2)), backgroundColor: "#0d9488", yAxisID: "y" },
+      { label: "Return Rate (%)", data: DATA.categories.map(d => d.return_rate_pct), type: "line", borderColor: "#e11d48", backgroundColor: "#e11d48", yAxisID: "y1" }
+    ]
+  },
+  options: { scales: { y: { position: "left" }, y1: { position: "right", grid: { drawOnChartArea: false } } } }
+});
+
+new Chart(document.getElementById("discChart"), {
+  type: "bar",
+  data: {
+    labels: DATA.discounts.map(d => d.discount_band),
+    datasets: [
+      { label: "Return Rate (%)", data: DATA.discounts.map(d => d.return_rate_pct), backgroundColor: "#e11d48" },
+      { label: "Net Margin (%)", data: DATA.discounts.map(d => d.net_margin_pct), backgroundColor: "#1e293b" }
+    ]
+  }
+});
+
+new Chart(document.getElementById("monthChart"), {
+  type: "line",
+  data: {
+    labels: DATA.monthly.map(d => d.order_month),
+    datasets: [
+      { label: "Gross GMV (Lakhs)", data: DATA.monthly.map(d => +(d.gross_gmv/1e5).toFixed(2)), borderColor: "#d97706", tension: 0.25 },
+      { label: "Net Revenue (Lakhs)", data: DATA.monthly.map(d => +(d.net_revenue/1e5).toFixed(2)), borderColor: "#0d9488", tension: 0.25 }
+    ]
+  }
+});
+
+new Chart(document.getElementById("reasonChart"), {
+  type: "doughnut",
+  data: {
+    labels: DATA.reasons.map(d => d.return_reason),
+    datasets: [{ data: DATA.reasons.map(d => d.incident_count), backgroundColor: ["#e11d48", "#d97706", "#0284c7", "#64748b"] }]
+  }
+});
+</script>
+</body>
+</html>

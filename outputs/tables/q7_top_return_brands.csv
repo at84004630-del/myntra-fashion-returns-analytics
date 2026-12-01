@@ -1,0 +1,11 @@
+brand,category,shipped_orders,returned_orders,return_rate_pct,size_fit_share_pct,reverse_logistics_cost,priority_rank
+Nike,Footwear,551,147,28.43,73.47,20123.7,1
+Red Tape,Footwear,598,149,26.56,76.51,20922.75,2
+SASSAFRAS,Women Western Wear,855,200,24.91,73.0,28577.75,3
+Libas,Ethnic Wear,686,156,24.26,66.03,22151.9,4
+Puma,Footwear,548,125,24.13,76.0,17473.8,5
+Tokyo Talkies,Women Western Wear,848,178,22.45,67.42,26431.8,6
+Vero Moda,Women Western Wear,866,183,22.32,64.48,25422.15,7
+Mango,Women Western Wear,854,171,21.51,67.25,25945.0,8
+Campus,Footwear,576,115,21.26,70.43,16860.75,9
+Biba,Ethnic Wear,655,129,20.74,54.26,18019.3,10

@@ -1,0 +1,7 @@
+city_tier,payment_channel,shipped_orders,rto_orders,rto_rate_pct,rto_logistics_loss
+Tier 1,COD,1151,97,8.43,7469.0
+Tier 1,Prepaid (UPI/Card/Wallet),5472,72,1.32,5544.0
+Tier 2,COD,1899,277,14.59,27921.6
+Tier 2,Prepaid (UPI/Card/Wallet),2847,31,1.09,3124.8
+Tier 3,COD,1685,356,21.13,47348.0
+Tier 3,Prepaid (UPI/Card/Wallet),1226,11,0.9,1463.0

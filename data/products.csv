@@ -1,0 +1,289 @@
+product_id,category,brand,mrp,unit_cogs
+SKU_0001,Women Western Wear,Vero Moda,1549,632.73
+SKU_0002,Women Western Wear,Vero Moda,2099,874.95
+SKU_0003,Women Western Wear,Vero Moda,3399,1561.39
+SKU_0004,Women Western Wear,Vero Moda,2849,1304.92
+SKU_0005,Women Western Wear,Vero Moda,2049,841.66
+SKU_0006,Women Western Wear,Vero Moda,2799,1136.44
+SKU_0007,Women Western Wear,Vero Moda,2649,1174.77
+SKU_0008,Women Western Wear,Vero Moda,3349,1540.21
+SKU_0009,Women Western Wear,Vero Moda,1699,736.49
+SKU_0010,Women Western Wear,Vero Moda,1499,703.79
+SKU_0011,Women Western Wear,Vero Moda,2399,981.51
+SKU_0012,Women Western Wear,Vero Moda,1549,698.3
+SKU_0013,Women Western Wear,Tokyo Talkies,1799,848.81
+SKU_0014,Women Western Wear,Tokyo Talkies,2799,1311.65
+SKU_0015,Women Western Wear,Tokyo Talkies,2899,1177.42
+SKU_0016,Women Western Wear,Tokyo Talkies,3249,1425.07
+SKU_0017,Women Western Wear,Tokyo Talkies,1949,848.46
+SKU_0018,Women Western Wear,Tokyo Talkies,3699,1747.91
+SKU_0019,Women Western Wear,Tokyo Talkies,3699,1525.86
+SKU_0020,Women Western Wear,Tokyo Talkies,2999,1321.52
+SKU_0021,Women Western Wear,Tokyo Talkies,1399,572.75
+SKU_0022,Women Western Wear,Tokyo Talkies,3099,1329.67
+SKU_0023,Women Western Wear,Tokyo Talkies,2199,914.47
+SKU_0024,Women Western Wear,Tokyo Talkies,3199,1373.4
+SKU_0025,Women Western Wear,Mango,1549,711.61
+SKU_0026,Women Western Wear,Mango,3099,1367.6
+SKU_0027,Women Western Wear,Mango,2249,1056.9
+SKU_0028,Women Western Wear,Mango,3899,1708.27
+SKU_0029,Women Western Wear,Mango,3449,1583.83
+SKU_0030,Women Western Wear,Mango,1499,632.45
+SKU_0031,Women Western Wear,Mango,3499,1561.03
+SKU_0032,Women Western Wear,Mango,3549,1535.1
+SKU_0033,Women Western Wear,Mango,1499,663.02
+SKU_0034,Women Western Wear,Mango,2699,1268.26
+SKU_0035,Women Western Wear,Mango,1599,751.76
+SKU_0036,Women Western Wear,Mango,1649,671.15
+SKU_0037,Women Western Wear,SASSAFRAS,1499,703.85
+SKU_0038,Women Western Wear,SASSAFRAS,3349,1448.58
+SKU_0039,Women Western Wear,SASSAFRAS,2699,1245.45
+SKU_0040,Women Western Wear,SASSAFRAS,1249,579.71
+SKU_0041,Women Western Wear,SASSAFRAS,2349,1036.63
+SKU_0042,Women Western Wear,SASSAFRAS,2049,946.2
+SKU_0043,Women Western Wear,SASSAFRAS,3149,1414.15
+SKU_0044,Women Western Wear,SASSAFRAS,1599,695.75
+SKU_0045,Women Western Wear,SASSAFRAS,3549,1644.37
+SKU_0046,Women Western Wear,SASSAFRAS,1549,662.44
+SKU_0047,Women Western Wear,SASSAFRAS,1799,800.29
+SKU_0048,Women Western Wear,SASSAFRAS,3849,1697.49
+SKU_0049,Men Casual Wear,Roadster,2499,1131.27
+SKU_0050,Men Casual Wear,Roadster,1949,942.15
+SKU_0051,Men Casual Wear,Roadster,2299,1103.85
+SKU_0052,Men Casual Wear,Roadster,2649,1203.15
+SKU_0053,Men Casual Wear,Roadster,949,407.68
+SKU_0054,Men Casual Wear,Roadster,1549,744.08
+SKU_0055,Men Casual Wear,Roadster,3199,1473.71
+SKU_0056,Men Casual Wear,Roadster,1949,892.14
+SKU_0057,Men Casual Wear,Roadster,1299,615.12
+SKU_0058,Men Casual Wear,Roadster,1999,935.54
+SKU_0059,Men Casual Wear,Roadster,1149,498.0
+SKU_0060,Men Casual Wear,Roadster,3449,1605.2
+SKU_0061,Men Casual Wear,HRX,2449,1182.04
+SKU_0062,Men Casual Wear,HRX,999,468.09
+SKU_0063,Men Casual Wear,HRX,3499,1687.37
+SKU_0064,Men Casual Wear,HRX,1999,912.92
+SKU_0065,Men Casual Wear,HRX,3149,1442.17
+SKU_0066,Men Casual Wear,HRX,1449,620.77
+SKU_0067,Men Casual Wear,HRX,1499,715.02
+SKU_0068,Men Casual Wear,HRX,3249,1556.79
+SKU_0069,Men Casual Wear,HRX,1699,818.0
+SKU_0070,Men Casual Wear,HRX,3199,1455.49
+SKU_0071,Men Casual Wear,HRX,2649,1193.85
+SKU_0072,Men Casual Wear,HRX,1149,565.25
+SKU_0073,Men Casual Wear,WROGN,2949,1414.68
+SKU_0074,Men Casual Wear,WROGN,3399,1489.6
+SKU_0075,Men Casual Wear,WROGN,3049,1487.76
+SKU_0076,Men Casual Wear,WROGN,1349,584.99
+SKU_0077,Men Casual Wear,WROGN,2199,991.84
+SKU_0078,Men Casual Wear,WROGN,2399,1068.58
+SKU_0079,Men Casual Wear,WROGN,1299,641.48
+SKU_0080,Men Casual Wear,WROGN,2649,1272.67
+SKU_0081,Men Casual Wear,WROGN,3299,1503.14
+SKU_0082,Men Casual Wear,WROGN,2149,1053.02
+SKU_0083,Men Casual Wear,WROGN,2249,1033.98
+SKU_0084,Men Casual Wear,WROGN,2399,1135.82
+SKU_0085,Men Casual Wear,Highlander,2699,1154.88
+SKU_0086,Men Casual Wear,Highlander,1449,704.41
+SKU_0087,Men Casual Wear,Highlander,2499,1087.9
+SKU_0088,Men Casual Wear,Highlander,2449,1090.14
+SKU_0089,Men Casual Wear,Highlander,2949,1385.72
+SKU_0090,Men Casual Wear,Highlander,3499,1644.59
+SKU_0091,Men Casual Wear,Highlander,1999,988.54
+SKU_0092,Men Casual Wear,Highlander,999,488.42
+SKU_0093,Men Casual Wear,Highlander,3099,1382.06
+SKU_0094,Men Casual Wear,Highlander,2299,1091.05
+SKU_0095,Men Casual Wear,Highlander,2399,1154.06
+SKU_0096,Men Casual Wear,Highlander,3049,1509.59
+SKU_0097,Ethnic Wear,Anouk,3949,1572.78
+SKU_0098,Ethnic Wear,Anouk,4299,1762.01
+SKU_0099,Ethnic Wear,Anouk,3749,1479.38
+SKU_0100,Ethnic Wear,Anouk,5149,2020.37
+SKU_0101,Ethnic Wear,Anouk,3749,1523.42
+SKU_0102,Ethnic Wear,Anouk,4749,2045.71
+SKU_0103,Ethnic Wear,Anouk,3799,1516.64
+SKU_0104,Ethnic Wear,Anouk,1999,789.18
+SKU_0105,Ethnic Wear,Anouk,5399,2305.44
+SKU_0106,Ethnic Wear,Anouk,4599,1872.32
+SKU_0107,Ethnic Wear,Anouk,2099,809.92
+SKU_0108,Ethnic Wear,Anouk,3549,1502.08
+SKU_0109,Ethnic Wear,Libas,3899,1669.68
+SKU_0110,Ethnic Wear,Libas,5999,2350.63
+SKU_0111,Ethnic Wear,Libas,5799,2299.59
+SKU_0112,Ethnic Wear,Libas,4249,1611.13
+SKU_0113,Ethnic Wear,Libas,1849,709.89
+SKU_0114,Ethnic Wear,Libas,2149,838.22
+SKU_0115,Ethnic Wear,Libas,4499,1783.45
+SKU_0116,Ethnic Wear,Libas,5049,2155.23
+SKU_0117,Ethnic Wear,Libas,3449,1430.89
+SKU_0118,Ethnic Wear,Libas,5799,2372.04
+SKU_0119,Ethnic Wear,Libas,1349,517.43
+SKU_0120,Ethnic Wear,Libas,4849,1965.25
+SKU_0121,Ethnic Wear,Biba,4499,1942.29
+SKU_0122,Ethnic Wear,Biba,3649,1571.31
+SKU_0123,Ethnic Wear,Biba,5499,2325.97
+SKU_0124,Ethnic Wear,Biba,5299,2183.21
+SKU_0125,Ethnic Wear,Biba,2299,998.89
+SKU_0126,Ethnic Wear,Biba,5199,2124.93
+SKU_0127,Ethnic Wear,Biba,2699,1172.95
+SKU_0128,Ethnic Wear,Biba,5949,2443.18
+SKU_0129,Ethnic Wear,Biba,1499,587.5
+SKU_0130,Ethnic Wear,Biba,1649,705.99
+SKU_0131,Ethnic Wear,Biba,4249,1733.67
+SKU_0132,Ethnic Wear,Biba,1849,770.81
+SKU_0133,Ethnic Wear,W,3199,1384.43
+SKU_0134,Ethnic Wear,W,5449,2328.56
+SKU_0135,Ethnic Wear,W,4999,1932.27
+SKU_0136,Ethnic Wear,W,3249,1368.25
+SKU_0137,Ethnic Wear,W,4749,1966.19
+SKU_0138,Ethnic Wear,W,2199,970.93
+SKU_0139,Ethnic Wear,W,4899,2055.37
+SKU_0140,Ethnic Wear,W,3899,1644.01
+SKU_0141,Ethnic Wear,W,2249,912.5
+SKU_0142,Ethnic Wear,W,5249,2151.23
+SKU_0143,Ethnic Wear,W,5149,2149.83
+SKU_0144,Ethnic Wear,W,2149,852.3
+SKU_0145,Footwear,Puma,2099,1050.49
+SKU_0146,Footwear,Puma,4049,1793.5
+SKU_0147,Footwear,Puma,3449,1569.02
+SKU_0148,Footwear,Puma,4349,2013.83
+SKU_0149,Footwear,Puma,5099,2318.08
+SKU_0150,Footwear,Puma,1699,879.02
+SKU_0151,Footwear,Puma,4849,2409.39
+SKU_0152,Footwear,Puma,6499,3175.35
+SKU_0153,Footwear,Puma,3149,1607.42
+SKU_0154,Footwear,Puma,5399,2599.52
+SKU_0155,Footwear,Puma,4399,2182.26
+SKU_0156,Footwear,Puma,1699,878.75
+SKU_0157,Footwear,Nike,4199,2003.74
+SKU_0158,Footwear,Nike,2799,1313.7
+SKU_0159,Footwear,Nike,5849,2906.97
+SKU_0160,Footwear,Nike,3499,1646.84
+SKU_0161,Footwear,Nike,4649,2334.94
+SKU_0162,Footwear,Nike,6249,2772.83
+SKU_0163,Footwear,Nike,4099,2053.42
+SKU_0164,Footwear,Nike,5599,2694.61
+SKU_0165,Footwear,Nike,2049,1036.32
+SKU_0166,Footwear,Nike,3999,1896.42
+SKU_0167,Footwear,Nike,3449,1605.96
+SKU_0168,Footwear,Nike,2299,1062.06
+SKU_0169,Footwear,Campus,6499,2959.24
+SKU_0170,Footwear,Campus,4949,2430.55
+SKU_0171,Footwear,Campus,4099,2074.45
+SKU_0172,Footwear,Campus,3849,1843.09
+SKU_0173,Footwear,Campus,4849,2476.66
+SKU_0174,Footwear,Campus,6149,2802.9
+SKU_0175,Footwear,Campus,6349,2908.37
+SKU_0176,Footwear,Campus,4949,2498.4
+SKU_0177,Footwear,Campus,1749,811.87
+SKU_0178,Footwear,Campus,4699,2164.98
+SKU_0179,Footwear,Campus,4099,2062.19
+SKU_0180,Footwear,Campus,3649,1834.52
+SKU_0181,Footwear,Red Tape,2649,1231.3
+SKU_0182,Footwear,Red Tape,1699,805.45
+SKU_0183,Footwear,Red Tape,5849,2650.09
+SKU_0184,Footwear,Red Tape,4449,2079.24
+SKU_0185,Footwear,Red Tape,5399,2581.8
+SKU_0186,Footwear,Red Tape,5949,2967.06
+SKU_0187,Footwear,Red Tape,2549,1216.66
+SKU_0188,Footwear,Red Tape,3949,1932.5
+SKU_0189,Footwear,Red Tape,4499,2073.07
+SKU_0190,Footwear,Red Tape,2799,1448.71
+SKU_0191,Footwear,Red Tape,4099,2042.37
+SKU_0192,Footwear,Red Tape,5849,2644.52
+SKU_0193,Activewear,HRX,1049,447.53
+SKU_0194,Activewear,HRX,999,481.04
+SKU_0195,Activewear,HRX,1499,677.04
+SKU_0196,Activewear,HRX,2649,1281.46
+SKU_0197,Activewear,HRX,1249,567.37
+SKU_0198,Activewear,HRX,1249,533.56
+SKU_0199,Activewear,HRX,1349,649.8
+SKU_0200,Activewear,HRX,1549,738.12
+SKU_0201,Activewear,HRX,1049,453.13
+SKU_0202,Activewear,HRX,1149,524.87
+SKU_0203,Activewear,HRX,1249,566.55
+SKU_0204,Activewear,HRX,1049,478.43
+SKU_0205,Activewear,Puma,949,412.91
+SKU_0206,Activewear,Puma,1549,666.83
+SKU_0207,Activewear,Puma,2249,994.06
+SKU_0208,Activewear,Puma,2899,1322.35
+SKU_0209,Activewear,Puma,2449,1137.79
+SKU_0210,Activewear,Puma,1549,652.6
+SKU_0211,Activewear,Puma,2249,1051.61
+SKU_0212,Activewear,Puma,1049,489.17
+SKU_0213,Activewear,Puma,1199,527.04
+SKU_0214,Activewear,Puma,1499,723.9
+SKU_0215,Activewear,Puma,2999,1281.13
+SKU_0216,Activewear,Puma,1149,511.26
+SKU_0217,Activewear,Cultsport,2499,1151.36
+SKU_0218,Activewear,Cultsport,1499,695.12
+SKU_0219,Activewear,Cultsport,1599,732.35
+SKU_0220,Activewear,Cultsport,2049,912.23
+SKU_0221,Activewear,Cultsport,999,416.61
+SKU_0222,Activewear,Cultsport,2499,1090.88
+SKU_0223,Activewear,Cultsport,1349,590.5
+SKU_0224,Activewear,Cultsport,2349,985.77
+SKU_0225,Activewear,Cultsport,2899,1348.69
+SKU_0226,Activewear,Cultsport,1649,697.17
+SKU_0227,Activewear,Cultsport,2899,1362.05
+SKU_0228,Activewear,Cultsport,2449,1125.91
+SKU_0229,Activewear,Domyos,1199,565.91
+SKU_0230,Activewear,Domyos,1449,622.26
+SKU_0231,Activewear,Domyos,2199,1022.27
+SKU_0232,Activewear,Domyos,2849,1190.71
+SKU_0233,Activewear,Domyos,2549,1148.23
+SKU_0234,Activewear,Domyos,2599,1160.69
+SKU_0235,Activewear,Domyos,1449,663.17
+SKU_0236,Activewear,Domyos,1799,838.64
+SKU_0237,Activewear,Domyos,1999,866.87
+SKU_0238,Activewear,Domyos,2799,1285.91
+SKU_0239,Activewear,Domyos,1149,531.51
+SKU_0240,Activewear,Domyos,2349,1055.87
+SKU_0241,Accessories & Beauty,Fastrack,1599,633.13
+SKU_0242,Accessories & Beauty,Fastrack,1299,477.82
+SKU_0243,Accessories & Beauty,Fastrack,1199,458.96
+SKU_0244,Accessories & Beauty,Fastrack,949,347.21
+SKU_0245,Accessories & Beauty,Fastrack,949,334.75
+SKU_0246,Accessories & Beauty,Fastrack,599,234.72
+SKU_0247,Accessories & Beauty,Fastrack,2049,772.98
+SKU_0248,Accessories & Beauty,Fastrack,2449,878.07
+SKU_0249,Accessories & Beauty,Fastrack,1799,657.53
+SKU_0250,Accessories & Beauty,Fastrack,2149,881.38
+SKU_0251,Accessories & Beauty,Fastrack,999,363.38
+SKU_0252,Accessories & Beauty,Fastrack,1649,626.22
+SKU_0253,Accessories & Beauty,Carlton London,899,356.9
+SKU_0254,Accessories & Beauty,Carlton London,1199,426.88
+SKU_0255,Accessories & Beauty,Carlton London,999,395.86
+SKU_0256,Accessories & Beauty,Carlton London,2249,904.03
+SKU_0257,Accessories & Beauty,Carlton London,1249,454.1
+SKU_0258,Accessories & Beauty,Carlton London,2299,876.56
+SKU_0259,Accessories & Beauty,Carlton London,2049,763.35
+SKU_0260,Accessories & Beauty,Carlton London,2199,776.85
+SKU_0261,Accessories & Beauty,Carlton London,1949,710.04
+SKU_0262,Accessories & Beauty,Carlton London,1099,442.35
+SKU_0263,Accessories & Beauty,Carlton London,699,273.42
+SKU_0264,Accessories & Beauty,Carlton London,1449,591.33
+SKU_0265,Accessories & Beauty,Lakme,1249,494.46
+SKU_0266,Accessories & Beauty,Lakme,1099,385.73
+SKU_0267,Accessories & Beauty,Lakme,2399,862.3
+SKU_0268,Accessories & Beauty,Lakme,749,276.08
+SKU_0269,Accessories & Beauty,Lakme,1899,718.97
+SKU_0270,Accessories & Beauty,Lakme,1349,491.73
+SKU_0271,Accessories & Beauty,Lakme,949,370.86
+SKU_0272,Accessories & Beauty,Lakme,649,227.82
+SKU_0273,Accessories & Beauty,Lakme,2099,852.39
+SKU_0274,Accessories & Beauty,Lakme,2149,844.11
+SKU_0275,Accessories & Beauty,Lakme,1349,525.5
+SKU_0276,Accessories & Beauty,Lakme,1699,661.34
+SKU_0277,Accessories & Beauty,Maybelline,2349,958.93
+SKU_0278,Accessories & Beauty,Maybelline,2399,900.93
+SKU_0279,Accessories & Beauty,Maybelline,1699,676.9
+SKU_0280,Accessories & Beauty,Maybelline,1749,611.56
+SKU_0281,Accessories & Beauty,Maybelline,999,388.91
+SKU_0282,Accessories & Beauty,Maybelline,1599,628.74
+SKU_0283,Accessories & Beauty,Maybelline,1449,532.62
+SKU_0284,Accessories & Beauty,Maybelline,1249,450.48
+SKU_0285,Accessories & Beauty,Maybelline,1299,526.74
+SKU_0286,Accessories & Beauty,Maybelline,1649,666.32
+SKU_0287,Accessories & Beauty,Maybelline,2149,784.98
+SKU_0288,Accessories & Beauty,Maybelline,1249,496.55
